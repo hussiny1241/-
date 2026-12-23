@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+*.db
+.next/
+node_modules/
+frontend/.env.local
+frontend/tsconfig.tsbuildinfo
+uploaded_log.json
+dist/
