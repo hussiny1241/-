@@ -18,6 +18,8 @@ infrastructure/
 docker-compose.yml     تشغيل محلي مع PostgreSQL
 ```
 
+راجع [DEPLOYMENT.md](DEPLOYMENT.md) لنشر الواجهة على Vercel والـAPI على Render.
+
 ## التشغيل المحلي باستخدام Docker
 
 1. انسخ `backend/.env.example` إلى `backend/.env`، ثم غيّر `ADMIN_TOKEN` إلى قيمة طويلة وعشوائية، وأدخل بيانات Cloudflare R2.
